@@ -1,0 +1,1 @@
+# Ko-chmas-mulk-e-lonlari
